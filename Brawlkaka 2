@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brawl Stars Banner</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  .app-banner {
+    display: flex;
+    align-items: center;
+    background: #ffcc00;
+    padding: 10px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 9999;
+  }
+  .app-banner img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+  }
+  .app-banner .text {
+    flex-grow: 1;
+  }
+  .app-banner a {
+    background: #007aff;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+  }
+  .content {
+    padding-top: 70px; /* space for banner */
+  }
+</style>
+</head>
+<body>
+
+<div class="app-banner">
+  <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Brawl_Stars_icon.png" alt="Brawl Stars">
+  <div class="text">
+    <strong>Brawl Stars</strong><br>
+    Tap to download from the App Store
+  </div>
+  <a href="https://apps.apple.com/us/app/brawl-stars/id1229016807">Open</a>
+</div>
+
+<div class="content">
+  <h1>Welcome to your Brawl Stars banner page!</h1>
+  <p>Scroll down to see the content behind the banner.</p>
+</div>
+
+</body>
+</html>
